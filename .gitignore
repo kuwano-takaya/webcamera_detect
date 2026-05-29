@@ -1,0 +1,14 @@
+.venv/
+.venv_runtime/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+logs/*.csv
+!logs/.gitkeep
+
+.env
+.env.*
+*.log

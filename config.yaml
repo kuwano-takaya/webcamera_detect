@@ -1,0 +1,46 @@
+camera:
+  index: 0
+  width: 1280
+  height: 720
+  max_hands: 2
+  mirror: true
+
+mode:
+  on_gesture: open_palm
+  off_gesture: fist
+  on_hold_seconds: 1.2
+  off_hold_seconds: 0.7
+
+hands:
+  cursor_hand: Left
+  action_hand: Right
+
+safety:
+  gesture_stable_frames: 3
+  gesture_hold_seconds: 0.12
+  pinch_min_hold_seconds: 0.12
+  action_cooldown_seconds: 0.8
+  swipe_cooldown_seconds: 1.0
+
+mouse:
+  sensitivity: 1.0
+  smoothing_alpha: 0.28
+  screen_edge_margin_px: 32
+  move_duration_seconds: 0.02
+
+swipe:
+  history_seconds: 0.45
+  min_distance: 0.16
+  min_speed: 0.75
+
+actions:
+  pointing: mouse_move
+  pinch: mouse_left_click
+  peace: hotkey:alt+tab
+  thumbs_up: key:enter
+  swipe_right: key:right
+  swipe_left: key:left
+  open_palm: key:space
+
+logging:
+  path: logs/gesture_log.csv
